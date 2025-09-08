@@ -10,7 +10,7 @@
 
     <meta name="keywords" content="Jupiter Legal Services" />
     <meta name="description" content="Jupiter Legal Services - Real Estate & Business Law Firm">
-    <meta name="author" content="thepacmedia.com">
+    <meta name="author" content="Pacmedia Creatives">
 
     <!-- Favicon -->
     <link rel="shortcut icon" href="{{ asset('img/favicon.png" type="image/x-icon') }}" />
